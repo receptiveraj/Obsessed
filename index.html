@@ -352,7 +352,7 @@ button:focus-visible{outline:3px solid var(--thread);outline-offset:3px}
     const all=n===checks.length;
     openBtn.disabled=!all;
     stage.classList.toggle('ready',all);
-    status.textContent=all?'All five promised. The seal is ready whenever you are, Mam.':words[n];
+    status.textContent=all?'All five promised. Now click to Open':words[n];
   }
   checks.forEach(c=>c.addEventListener('change',()=>{
     update();
